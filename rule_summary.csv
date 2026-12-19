@@ -1,0 +1,16 @@
+rule_id,dimension,severity,description,records_checked,records_failed,pass_rate_%
+R01,Completeness,Medium,Age is not missing,3060,124,95.95
+R02,Completeness,High,Diagnosis code is not missing,3060,93,96.96
+R03,Completeness,Low,Insurance type is not missing,3060,153,95.0
+R04,Completeness,Low,Phone number is not missing,3060,88,97.12
+R05,Validity,High,Age is between 0 and 110,2936,45,98.47
+R06,Validity,Medium,Gender is 'Male' or 'Female',3060,479,84.35
+R07,Validity,Low,Phone has exactly 10 digits,2972,91,96.94
+R08,Validity,High,Diagnosis code format is letter + 2 digits (or UNK),2967,65,97.81
+R09,Validity,High,Bill amount is not negative,3060,32,98.95
+R10,Uniqueness,High,record_id appears only once,3060,60,98.04
+R11,Consistency,High,Discharge date is not before admission date,3060,92,96.99
+R12,Consistency,Medium,Length of stay matches the dates,3060,182,94.05
+R13,Timeliness,Medium,Record entered within 7 days of discharge,3060,285,90.69
+R14,Accuracy,High,Admission date is not in the future,3060,30,99.02
+R15,Accuracy,Medium,Bill amount is not an extreme outlier,3028,15,99.5
